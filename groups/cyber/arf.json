@@ -361,6 +361,11 @@
                   "name": "LearBase",
                   "type": "url",
                   "url": "https://leakbase.io/"
+                },
+                {
+                  "name": "HaveIbeEnzuckered",
+                  "type": "url",
+                  "url": "https://haveibeenzuckered.com/"
                 }
               ]
             },
@@ -995,6 +1000,11 @@
               "url": "https://www.user-searcher.com/"
             },
             {
+              "name": "Name-Variant-Search",
+              "type": "url",
+              "url": "https://bellingcat.github.io/name-variant-search/"
+            },
+            {
               "name": "OnlySearch",
               "type": "url",
               "url": "http://onlysearch.co/"
@@ -1003,6 +1013,11 @@
               "name": "UserSearch",
               "type": "url",
               "url": "https://usersearch.ai/"
+            },
+            {
+              "name": "Discord.ID",
+              "type": "url",
+              "url": "https://discord.id/"
             },
             {
               "name": "NameMC",
@@ -1156,9 +1171,19 @@
               "url": "https://exportcomments.com/"
             },
             {
+              "name": "Whopostedwhat",
+              "type": "url",
+              "url": "https://whopostedwhat.com/"
+            },
+            {
               "name": "OpenSanctions",
               "type": "url",
               "url": "https://www.opensanctions.org/"
+            },
+            {
+              "name": "SowSearch",
+              "type": "url",
+              "url": "https://www.sowsearch.info/"
             },
             {
               "name": "SourceGraph",
