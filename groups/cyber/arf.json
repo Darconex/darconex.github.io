@@ -289,87 +289,6 @@
               "url": "https://easydmarc.com/"
             },
             {
-              "name": "Data Breach",
-              "type": "folder",
-              "children": [
-                {
-                  "name": "Ashley Madison",
-                  "type": "url",
-                  "url": "https://ashley.cynic.al/"
-                },
-                {
-                  "name": "Dehashed",
-                  "type": "url",
-                  "url": "https://dehashed.com/"
-                },
-                {
-                  "name": "Hudsonrock",
-                  "type": "url",
-                  "url": "https://www.hudsonrock.com/threat-intelligence-cybercrime-tools"
-                },
-                {
-                  "name": "Have I Been Pwned",
-                  "type": "url",
-                  "url": "https://haveibeenpwned.com/"
-                },
-                {
-                  "name": "Have I Been Sold",
-                  "type": "url",
-                  "url": "https://haveibeensold.app/"
-                },
-                {
-                  "name": "Leaked Password",
-                  "type": "url",
-                  "url": "https://leakedpassword.com/"
-                },
-                {
-                  "name": "Password Database",
-                  "type": "url",
-                  "url": "https://www.passwordsdatabase.com/"
-                },
-                {
-                  "name": "Data Leak Check",
-                  "type": "url",
-                  "url": "https://cybernews.com/personal-data-leak-check/"
-                },
-                {
-                  "name": "HPI",
-                  "type": "url",
-                  "url": "https://sec.hpi.de/ilc/"
-                },
-                {
-                  "name": "Identity Checker",
-                  "type": "url",
-                  "url": "https://www.f-secure.com/en/identity-theft-checker"
-                },
-                {
-                  "name": "HackCheck",
-                  "type": "url",
-                  "url": "https://www.avast.com/hackcheck"
-                },
-                {
-                  "name": "BreachForums",
-                  "type": "url",
-                  "url": "https://breachforums.st/"
-                },
-                {
-                  "name": "BonjourLaFuite",
-                  "type": "url",
-                  "url": "https://bonjourlafuite.eu.org/"
-                },
-                {
-                  "name": "LearBase",
-                  "type": "url",
-                  "url": "https://leakbase.io/"
-                },
-                {
-                  "name": "HaveIbeEnzuckered",
-                  "type": "url",
-                  "url": "https://haveibeenzuckered.com/"
-                }
-              ]
-            },
-            {
               "name": "Header Analysis",
               "type": "folder",
               "children": [
@@ -1026,6 +945,286 @@
             }
           ]
         },
+        
+Voici la version corrigée et complète de votre JSON avec toutes les incohérences de structure résolues. J'ai également validé la syntaxe JSON pour m'assurer qu'elle est correcte.
+
+json
+Copier le code
+{
+  "name": "Data Cyber",
+  "type": "folder",
+  "children": [
+    {
+      "name": "OSINT",
+      "type": "folder",
+      "children": [
+        {
+          "name": "Authentication",
+          "type": "folder",
+          "children": [
+            {
+              "name": "CyberChef",
+              "type": "url",
+              "url": "https://gchq.github.io/CyberChef/"
+            },
+            {
+              "name": "NTLM",
+              "type": "url",
+              "url": "https://ntlm.pw/"
+            },
+            {
+              "name": "CRT",
+              "type": "url",
+              "url": "https://crt.sh/"
+            },
+            {
+              "name": "2FA Directory",
+              "type": "url",
+              "url": "https://2fa.directory/fr/"
+            },
+            {
+              "name": "Regex101",
+              "type": "url",
+              "url": "https://regex101.com/"
+            },
+            {
+              "name": "URL Decoder",
+              "type": "url",
+              "url": "https://www.urldecoder.io/"
+            },
+            {
+              "name": "URL Encoder",
+              "type": "url",
+              "url": "https://www.urlencoder.org/"
+            },
+            {
+              "name": "Base64 Decode",
+              "type": "url",
+              "url": "https://www.base64decode.org/"
+            },
+            {
+              "name": "Crackstation",
+              "type": "url",
+              "url": "https://crackstation.net/"
+            },
+            {
+              "name": "Hash Analyzer",
+              "type": "url",
+              "url": "https://www.tunnelsup.com/hash-analyzer/"
+            },
+            {
+              "name": "HashCat",
+              "type": "url",
+              "url": "https://hashcat.net/hashcat/"
+            },
+            {
+              "name": "MD5",
+              "type": "url",
+              "url": "https://md5.gromweb.com/"
+            },
+            {
+              "name": "Quiqpiuq",
+              "type": "url",
+              "url": "https://quipqiup.com/"
+            },
+            {
+              "name": "JWT",
+              "type": "url",
+              "url": "https://jwt.io/"
+            },
+            {
+              "name": "IT-Tools",
+              "type": "url",
+              "url": "https://it-tools.tech/"
+            }
+          ]
+        },
+        {
+          "name": "Cryptocurrency",
+          "type": "folder",
+          "children": [
+            {
+              "name": "BlockCypher",
+              "type": "url",
+              "url": "https://live.blockcypher.com/"
+            },
+            {
+              "name": "Bitref",
+              "type": "url",
+              "url": "https://bitref.com/"
+            },
+            {
+              "name": "OXT",
+              "type": "url",
+              "url": "https://oxt.me/"
+            },
+            {
+              "name": "Chainabuse",
+              "type": "url",
+              "url": "https://www.chainabuse.com/"
+            },
+            {
+              "name": "Dictynna",
+              "type": "url",
+              "url": "https://dictynna.com/graph/orb"
+            },
+            {
+              "name": "BreadCrumbs",
+              "type": "url",
+              "url": "https://www.breadcrumbs.app/"
+            }
+          ]
+        },
+        {
+          "name": "Header Analysis",
+          "type": "folder",
+          "children": [
+            {
+              "name": "MHA Azure",
+              "type": "url",
+              "url": "https://mha.azurewebsites.net/"
+            },
+            {
+              "name": "Analyzer Header",
+              "type": "url",
+              "url": "https://toolbox.googleapps.com/apps/messageheader/analyzeheader"
+            },
+            {
+              "name": "Mail Header",
+              "type": "url",
+              "url": "https://mailheader.org/"
+            }
+          ]
+        },
+        {
+          "name": "Username",
+          "type": "folder",
+          "children": [
+            {
+              "name": "WhatsMyName",
+              "type": "url",
+              "url": "https://whatsmyname.app/"
+            },
+            {
+              "name": "Blackbird OSINT",
+              "type": "url",
+              "url": "https://blackbird-osint.herokuapp.com/"
+            },
+            {
+              "name": "User-Searcher",
+              "type": "url",
+              "url": "https://www.user-searcher.com/"
+            },
+            {
+              "name": "Name-Variant-Search",
+              "type": "url",
+              "url": "https://bellingcat.github.io/name-variant-search/"
+            },
+            {
+              "name": "OnlySearch",
+              "type": "url",
+              "url": "http://onlysearch.co/"
+            },
+            {
+              "name": "UserSearch",
+              "type": "url",
+              "url": "https://usersearch.ai/"
+            },
+            {
+              "name": "Discord.ID",
+              "type": "url",
+              "url": "https://discord.id/"
+            },
+            {
+              "name": "NameMC",
+              "type": "url",
+              "url": "https://namemc.com/"
+            }
+          ]
+        },
+        {
+          "name": "Data Breach",
+          "type": "folder",
+          "children": [
+            {
+              "name": "Ashley Madison",
+              "type": "url",
+              "url": "https://ashley.cynic.al/"
+            },
+            {
+              "name": "Dehashed",
+              "type": "url",
+              "url": "https://dehashed.com/"
+            },
+            {
+              "name": "Hudsonrock",
+              "type": "url",
+              "url": "https://www.hudsonrock.com/threat-intelligence-cybercrime-tools"
+            },
+            {
+              "name": "Have I Been Pwned",
+              "type": "url",
+              "url": "https://haveibeenpwned.com/"
+            },
+            {
+              "name": "Have I Been Sold",
+              "type": "url",
+              "url": "https://haveibeensold.app/"
+            },
+            {
+              "name": "Leaked Password",
+              "type": "url",
+              "url": "https://leakedpassword.com/"
+            },
+            {
+              "name": "Password Database",
+              "type": "url",
+              "url": "https://www.passwordsdatabase.com/"
+            },
+            {
+              "name": "Data Leak Check",
+              "type": "url",
+              "url": "https://cybernews.com/personal-data-leak-check/"
+            },
+            {
+              "name": "HPI",
+              "type": "url",
+              "url": "https://sec.hpi.de/ilc/"
+            },
+            {
+              "name": "Identity Checker",
+              "type": "url",
+              "url": "https://www.f-secure.com/en/identity-theft-checker"
+            },
+            {
+              "name": "HackCheck",
+              "type": "url",
+              "url": "https://www.avast.com/hackcheck"
+            },
+            {
+              "name": "BreachForums",
+              "type": "url",
+              "url": "https://breachforums.st/"
+            },
+            {
+              "name": "BonjourLaFuite",
+              "type": "url",
+              "url": "https://bonjourlafuite.eu.org/"
+            },
+            {
+              "name": "LeakBase",
+              "type": "url",
+              "url": "https://leakbase.io/"
+            },
+            {
+              "name": "HaveIbeEnzuckered",
+              "type": "url",
+              "url": "https://haveibeenzuckered.com/"
+            }
+          ]
+        }
+      ]
+    }
         {
           "name": "Other",
           "type": "folder",
