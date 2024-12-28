@@ -1210,8 +1210,10 @@
                   "url": "https://yout.com/"
                 }
               ]
-        },
-        {
+            }
+           ]
+           },
+         {
           "name": "Github",
           "type": "folder",
           "children": [
