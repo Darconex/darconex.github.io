@@ -1194,24 +1194,20 @@
               "name": "SearX",
               "type": "url",
               "url": "https://searx.space/"
-            }
-           ]
-           "name": "Upload",
-              "type": "folder",
-              "children": [
-                {
-                  "name": "Tiktok (ssstik)",
-                  "type": "url",
-                  "url": "https://ssstik.io/fr"
-                },
-                {
-                  "name": "Youtube (yout)",
-                  "type": "url",
-                  "url": "https://yout.com/"
+            },
+            {
+              "name": "Yout",
+              "type": "url",
+              "url": "https://yout.com/"
+            },
+            {
+              "name": "Ssstik",
+              "type": "url",
+              "url": "https://ssstik.io/"
             }
           ]
-         },
-         {
+        },
+        {
           "name": "Github",
           "type": "folder",
           "children": [
