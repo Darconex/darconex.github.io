@@ -1208,11 +1208,10 @@
                   "name": "Youtube (yout)",
                   "type": "url",
                   "url": "https://yout.com/"
-                }
-              ]
-            }
-           ]
-           },
+          ]
+        }
+      ]
+    },
          {
           "name": "Github",
           "type": "folder",
