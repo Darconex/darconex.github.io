@@ -929,9 +929,10 @@
               "url": "http://onlysearch.co/"
             },
             {
-              "name": "UserSearch",
+              "name": "UserSearch (freemium)",
               "type": "url",
-              "url": "https://usersearch.ai/"
+              "url": "https://usersearch.com/",
+              "description": "Recherche par pseudo, email et téléphone dans des sources publiques et des données premium réunies dans une plateforme. Certains pseudos sans compte ; accès complet avec compte, données premium payantes."
             },
             {
               "name": "Discord.ID",
